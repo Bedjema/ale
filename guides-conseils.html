@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guides & Conseils – Assurance RC Pro Foires, Marchés & Manèges | Assurance Alexandre</title>
+  <meta name="description" content="Guides et conseils pratiques pour les marchands forains et exploitants de manèges : obligations, réglementation, responsabilité civile et contrôle technique.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <style>
+    /* ===== COMPACT INNER HERO (page-scoped) ===== */
+    .inner-hero { position: relative; background: var(--bg-light); padding: 32px 0 40px; overflow: hidden; }
+    .inner-hero .hero-shape { position: absolute; top: 0; right: 0; width: 34%; height: 100%; background: var(--green); clip-path: polygon(28% 0, 100% 0, 100% 100%, 0 100%); }
+    .inner-hero .container { position: relative; z-index: 2; }
+    .inner-hero h1 { font-size: clamp(1.5rem, 2.3vw, 2rem); line-height: 1.18; margin-bottom: 10px; max-width: 620px; }
+    .inner-hero .hero-lead { font-size: .92rem; max-width: 520px; margin-bottom: 0; }
+    .inner-hero .eyebrow { margin-bottom: 4px; font-size: .72rem; }
+    .inner-hero .breadcrumb { font-size: .78rem; margin-bottom: 10px; }
+    .inner-hero-img { height: 150px; border-radius: 12px; box-shadow: 0 16px 32px -18px rgba(20,75,36,.4); }
+    .inner-hero-img i { font-size: 1.5rem; }
+    .inner-hero-img span { font-size: .6rem; }
+    @media (max-width: 991px) {
+      .inner-hero { padding: 24px 0 30px; }
+      .inner-hero .hero-shape { width: 100%; height: 42%; bottom: 0; top: auto; clip-path: none; opacity: .1; }
+      .inner-hero h1 { font-size: 1.4rem; }
+      .inner-hero-img { height: 120px; margin-top: 16px; }
+    }
+
+    /* ===== FEATURED ARTICLE ===== */
+    .featured-article { background: #fff; border: 1px solid var(--border); border-radius: 14px; overflow: hidden; box-shadow: 0 18px 40px -28px rgba(20,75,36,.45); }
+    .featured-article .fa-img { height: 260px; }
+    .featured-article .fa-body { padding: 28px; }
+    .featured-article .fa-tag { display: inline-block; background: var(--orange); color: #fff; font-size: .68rem; font-weight: 700; padding: 4px 12px; border-radius: 20px; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 12px; }
+    .featured-article h2 { font-size: 1.35rem; margin-bottom: 10px; }
+    .featured-article p { font-size: .9rem; color: var(--muted); margin-bottom: 16px; }
+    @media (max-width: 767px) {
+      .featured-article .fa-img { height: 180px; }
+      .featured-article .fa-body { padding: 20px; }
+    }
+
+    /* ===== CATEGORY PILLS ===== */
+    .cat-pills { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 32px; }
+    .cat-pills a { display: inline-block; padding: 7px 16px; border-radius: 20px; border: 1px solid var(--border); background: #fff; color: var(--green); font-weight: 600; font-size: .82rem; transition: .2s; }
+    .cat-pills a:hover, .cat-pills a.active { background: var(--green); color: #fff; border-color: var(--green); }
+
+    /* ===== ARTICLE CARDS ===== */
+    .article-card { background: #fff; border: 1px solid var(--border); border-radius: 14px; overflow: hidden; height: 100%; transition: .25s; display: flex; flex-direction: column; }
+    .article-card:hover { border-color: var(--orange); transform: translateY(-3px); box-shadow: 0 22px 44px -28px rgba(20,75,36,.45); }
+    .article-card .ac-img { height: 160px; }
+    .article-card .ac-body { padding: 20px; flex: 1; display: flex; flex-direction: column; }
+    .article-card .ac-cat { font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--orange); margin-bottom: 6px; }
+    .article-card h3 { font-size: 1rem; margin-bottom: 8px; line-height: 1.35; }
+    .article-card p { font-size: .82rem; color: var(--muted); margin-bottom: 14px; flex: 1; }
+    .article-card .link-more { font-size: .82rem; }
+
+    /* ===== PAGINATION ===== */
+    .pagination-wrap { display: flex; justify-content: center; gap: 6px; margin-top: 40px; }
+    .pagination-wrap a, .pagination-wrap span { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 8px; border: 1px solid var(--border); color: var(--green); font-weight: 600; font-size: .85rem; background: #fff; }
+    .pagination-wrap a:hover { border-color: var(--orange); color: var(--orange); }
+    .pagination-wrap .active { background: var(--green); color: #fff; border-color: var(--green); }
+    .pagination-wrap .disabled { opacity: .4; pointer-events: none; }
+  </style>
+</head>
+<body>
+
+<!-- ============ TOP BAR ============ -->
+<div class="topbar">
+  <div class="container d-flex justify-content-between align-items-center">
+    <div class="topbar-left">
+      <a href="tel:0970170272"><i class="bi bi-telephone-fill"></i> 09 701 702 72</a>
+      <a href="mailto:souscription@cfassurances.com" class="d-none d-md-inline"><i class="bi bi-envelope-fill"></i> souscription@cfassurances.com</a>
+    </div>
+    <div class="topbar-right d-none d-md-flex">
+      <a href="espace-client.html"><i class="bi bi-grid-fill"></i> Espace client</a>
+      <a href="mon-compte.html"><i class="bi bi-person-fill"></i> Mon compte</a>
+      <a href="declarer-sinistre.html"><i class="bi bi-exclamation-triangle-fill"></i> Sinistre</a>
+    </div>
+  </div>
+</div>
+
+<!-- ============ MAIN HEADER ============ -->
+<header class="site-header sticky-top">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <img src="assets/images/logo_assurances_alexandre.png.webp" alt="Assurance Alexandre" height="46" width="190">
+    </a>
+    <nav class="main-nav d-none d-xl-flex">
+      <ul class="nav-list">
+         
+        <li class="has-mega">
+          <a href="nos-assurances.html">Nos Assurances <i class="bi bi-chevron-down"></i></a>
+          <div class="mega">
+            <div class="mega-col">
+              <span class="mega-title">Nos produits</span>
+              <a href="pack-essentiel.html"><strong>Pack L'Essentiel</strong><small>Foires & Marchés – 59 €/an</small></a>
+              <a href="rc-maneges-categorie-1.html"><strong>RC Manèges Cat. 1</strong><small>219 €/an</small></a>
+              <a href="rc-maneges-categorie-2.html"><strong>RC Manèges Cat. 2</strong><small>519 €/an</small></a>
+            </div>
+            <div class="mega-col mega-info">
+              <span class="mega-title">Aide au choix</span>
+              <a href="comparateur-garanties.html">Comparateur des garanties</a>
+              <a href="comment-ca-marche.html">Comment ça marche ?</a>
+            </div>
+          </div>
+        </li>
+        <li><a href="comment-ca-marche.html">Comment ça marche ?</a></li>
+        <li><a href="guides-conseils.html" class="active">Guides & Conseils</a></li>
+        <li><a href="le-cabinet.html">Le Cabinet</a></li>
+        <li><a href="contact.html">Contact</a></li><li><a href="faq.html">Faq</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions d-flex align-items-center">
+      <a href="panier" class="action-icon cart" aria-label="Panier">
+        <i class="bi bi-cart3"></i>
+        <span class="cart-count">0</span>
+      </a>
+      <a href="nos-assurances.html" class="btn btn-orange btn-cta d-none d-sm-inline-flex">Obtenir mon assurance</a>
+      <button class="nav-toggle d-xl-none" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-label="Menu">
+        <i class="bi bi-list"></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MOBILE MENU ============ -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu">
+  <div class="offcanvas-header">
+    <img src="assets/images/logo_assurances_alexandre.png.webp" alt="Assurance Alexandre" height="38" width="200">
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body">
+    <ul class="mobile-nav">
+       
+      <li><a href="nos-assurances.html">Nos Assurances</a></li>
+      <li class="sub"><a href="pack-essentiel.html">Pack L'Essentiel – 59 €/an</a></li>
+      <li class="sub"><a href="rc-maneges-categorie-1.html">RC Manèges Cat. 1 – 219 €/an</a></li>
+      <li class="sub"><a href="rc-maneges-categorie-2.html">RC Manèges Cat. 2 – 519 €/an</a></li>
+      <li class="sub"><a href="comparateur-garanties.html">Comparateur des garanties</a></li>
+      <li><a href="comment-ca-marche.html">Comment ça marche ?</a></li>
+      <li><a href="guides-conseils.html">Guides & Conseils</a></li>
+      <li><a href="le-cabinet.html">Le Cabinet</a></li>
+      <li><a href="espace-client.html">Espace client</a></li>
+      <li><a href="declarer-sinistre.html">Déclarer un sinistre</a></li>
+      <li><a href="contact.html">Contact</a></li><li><a href="faq.html">Faq</a></li>
+    </ul>
+    <a href="nos-assurances.html" class="btn btn-orange w-100 mt-3">Obtenir mon assurance</a>
+  </div>
+</div>
+
+<!-- ============ INNER HERO ============ -->
+<section class="inner-hero">
+  <div class="hero-shape"></div>
+  <div class="container">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html" style="color:var(--green);">Accueil</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Guides & Conseils</li>
+      </ol>
+    </nav>
+    <div class="row align-items-center g-4">
+      <div class="col-lg-8">
+        <span class="eyebrow">Ressources</span>
+        <h1>Guides & Conseils</h1>
+        <p class="hero-lead">Articles pratiques et repères pour les marchands forains et exploitants de manèges : obligations, réglementation, responsabilité civile et contrôle technique.</p>
+      </div>
+      <div class="col-lg-4">
+        <div class="inner-hero-img img-placeholder">
+          <i class="bi bi-image"></i>
+          <span>Guides pratiques</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURED ARTICLE ============ -->
+<section style="padding:50px 0 30px;background:var(--bg-neutral);">
+  <div class="container">
+    <span class="eyebrow">À la une</span>
+    <div class="featured-article">
+      <div class="row g-0">
+        <div class="col-lg-5">
+          <div class="fa-img img-placeholder" style="height:100%;min-height:260px;"><i class="bi bi-image"></i><span>Marché forain</span></div>
+        </div>
+        <div class="col-lg-7">
+          <div class="fa-body">
+            <span class="fa-tag">Obligations</span>
+            <h2>Assurance obligatoire pour les marchands forains : ce qu'il faut savoir</h2>
+            <p>De nombreuses communes exigent une attestation d'assurance pour l'occupation du domaine public ou un emplacement sur les marchés. Cet article fait le point sur les obligations et les points de vigilance pour les professionnels non sédentaires.</p>
+            <p style="font-size:.78rem;color:var(--muted);"><i class="bi bi-info-circle"></i> Contenu éditorial à confirmer — article en cours de rédaction.</p>
+            <a href="article-obligations-assurance-marches.html" class="btn btn-orange px-4">Lire l'article</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CATEGORIES + ARTICLE GRID ============ -->
+<section style="padding:30px 0 60px;background:var(--bg-neutral);">
+  <div class="container">
+    <div class="cat-pills">
+      <a href="#" class="active">Tous les articles</a>
+      <a href="#">Obligations</a>
+      <a href="#">Réglementation</a>
+      <a href="#">Responsabilité</a>
+      <a href="#">Manèges</a>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <article class="article-card">
+          <div class="ac-img img-placeholder"><i class="bi bi-image"></i><span>Guide marché</span></div>
+          <div class="ac-body">
+            <span class="ac-cat">Obligations</span>
+            <h3>Assurance obligatoire pour les marchands forains</h3>
+            <p>Ce que les communes demandent, les justificatifs à prévoir et les points à vérifier avant de souscrire.</p>
+            <a href="article-obligations-assurance-marches.html" class="link-more">Lire la suite <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-4">
+        <article class="article-card">
+          <div class="ac-img img-placeholder"><i class="bi bi-image"></i><span>Guide manège</span></div>
+          <div class="ac-body">
+            <span class="ac-cat">Réglementation</span>
+            <h3>Contrôle technique des manèges : ce qu'il faut savoir</h3>
+            <p>Repères sur les contrôles techniques et les vérifications périodiques des matériels itinérants de fêtes foraines.</p>
+            <a href="article-controle-technique-maneges.html" class="link-more">Lire la suite <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-4">
+        <article class="article-card">
+          <div class="ac-img img-placeholder"><i class="bi bi-image"></i><span>Guide RC</span></div>
+          <div class="ac-body">
+            <span class="ac-cat">Responsabilité</span>
+            <h3>RC locative : ce que couvre vraiment votre assurance</h3>
+            <p>Comprendre la responsabilité civile locative et son articulation avec votre activité professionnelle.</p>
+            <a href="article-rc-locative.html" class="link-more">Lire la suite <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-4">
+        <article class="article-card">
+          <div class="ac-img img-placeholder"><i class="bi bi-image"></i><span>Guide cyber</span></div>
+          <div class="ac-body">
+            <span class="ac-cat">Prévention</span>
+            <h3>Cybersécurité des professionnels : les bonnes pratiques</h3>
+            <p>Emails frauduleux, mots de passe, sauvegardes : les réflexes de base pour protéger votre activité numérique.</p>
+            <a href="#" class="link-more">Lire la suite <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-4">
+        <article class="article-card">
+          <div class="ac-img img-placeholder"><i class="bi bi-image"></i><span>Guide fraude</span></div>
+          <div class="ac-body">
+            <span class="ac-cat">Prévention</span>
+            <h3>Protéger ses informations bancaires face aux tentatives de fraude</h3>
+            <p>Les bons réflexes pour ne jamais communiquer vos identifiants et reconnaître les messages frauduleux.</p>
+            <a href="#" class="link-more">Lire la suite <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-4">
+        <article class="article-card">
+          <div class="ac-img img-placeholder"><i class="bi bi-image"></i><span>Guide numérique</span></div>
+          <div class="ac-body">
+            <span class="ac-cat">Prévention</span>
+            <h3>Vie privée et vie professionnelle : pourquoi séparer ses usages</h3>
+            <p>Messageries, mots de passe, stockage : limiter les risques en séparant vos usages personnels et professionnels.</p>
+            <a href="#" class="link-more">Lire la suite <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- PAGINATION -->
+    <div class="pagination-wrap">
+      <span class="disabled"><i class="bi bi-chevron-left"></i></span>
+      <span class="active">1</span>
+      <a href="#">2</a>
+      <a href="#"><i class="bi bi-chevron-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="cta-band" style="background:linear-gradient(135deg,#b9c4bc 0%,#d7ded9 100%);">
+  <div class="cta-overlay"></div>
+  <div class="container position-relative text-center">
+    <h2>Une question sur votre assurance ?</h2>
+    <p>Nos conseillers vous répondent et vous orientent vers la formule adaptée.</p>
+    <div class="cta-buttons">
+      <a href="contact.html" class="btn btn-orange px-4">Contactez-nous</a>
+      <a href="tel:0970170272" class="btn btn-ghost px-4">09 701 702 72</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <img src="assets/images/logo_assurances_alexandre.png.webp" alt="Assurance Alexandre" height="40" width="200" class="mb-3">
+        <p>Spécialiste de l'assurance RC Pro pour les commerçants non sédentaires et les forains.</p>
+        <p class="ft-contact"><i class="bi bi-telephone"></i> 09 701 702 72<br><i class="bi bi-envelope"></i> souscription@cfassurances.com</p>
+      </div>
+      <div class="col-lg-2 col-md-4"><h4>Nos assurances</h4><ul><li><a href="pack-essentiel.html">Pack L'Essentiel</a></li><li><a href="rc-maneges-categorie-1.html">RC Manèges Cat. 1</a></li><li><a href="rc-maneges-categorie-2.html">RC Manèges Cat. 2</a></li><li><a href="comparateur-garanties.html">Comparateur</a></li></ul></div>
+      <div class="col-lg-2 col-md-4"><h4>Informations</h4><ul><li><a href="le-cabinet.html">Le Cabinet</a></li><li><a href="comment-ca-marche.html">Comment ça marche ?</a></li><li><a href="guides-conseils.html">Guides & Conseils</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
+      <div class="col-lg-2 col-md-4"><h4>Espace client</h4><ul><li><a href="espace-client.html">Espace client</a></li><li><a href="espace-client.html">Mon compte</a></li><li><a href="declarer-sinistre.html">Déclarer un sinistre</a></li><li><a href="contact.html">Contact</a></li><li><a href="faq.html">Faq</a></li></ul></div>
+      <div class="col-lg-2"><h4>Légal</h4><ul><li>ORIAS 13003987</li><li>SIREN 790 883 839</li><li>CF Assurance – SASU</li></ul></div>
+    </div>
+    <hr>
+    <div class="ft-bottom"><span>© 2026 Assurance Alexandre – CF Assurance. Tous droits réservés. · <span> </span></span><span><a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Politique de confidentialité</a></span></div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

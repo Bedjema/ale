@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nos assurances RC Pro – Foires, Marchés & Manèges | Assurance Alexandre</title>
+  <meta name="description" content="Découvrez nos solutions RC Pro pour marchands forains et exploitants de manèges : Pack L'Essentiel 59€/an, RC Manèges Cat. 1 219€/an, Cat. 2 519€/an.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <style>
+    /* ===== COMPACT INNER HERO (page-scoped) ===== */
+    .inner-hero { position: relative; background: var(--bg-light); padding: 32px 0 40px; overflow: hidden; }
+    .inner-hero .hero-shape { position: absolute; top: 0; right: 0; width: 34%; height: 100%; background: var(--green); clip-path: polygon(28% 0, 100% 0, 100% 100%, 0 100%); }
+    .inner-hero .container { position: relative; z-index: 2; }
+    .inner-hero h1 { font-size: clamp(1.5rem, 2.3vw, 2rem); line-height: 1.18; margin-bottom: 10px; max-width: 620px; }
+    .inner-hero .hero-lead { font-size: .92rem; max-width: 520px; margin-bottom: 0; }
+    .inner-hero .eyebrow { margin-bottom: 4px; font-size: .72rem; }
+    .inner-hero .breadcrumb { font-size: .78rem; margin-bottom: 10px; }
+    .inner-hero-img { height: 150px; border-radius: 12px; box-shadow: 0 16px 32px -18px rgba(20,75,36,.4); }
+    .inner-hero-img i { font-size: 1.5rem; }
+    .inner-hero-img span { font-size: .6rem; }
+    @media (max-width: 991px) {
+      .inner-hero { padding: 24px 0 30px; }
+      .inner-hero .hero-shape { width: 100%; height: 42%; bottom: 0; top: auto; clip-path: none; opacity: .1; }
+      .inner-hero h1 { font-size: 1.4rem; }
+      .inner-hero-img { height: 120px; margin-top: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ============ TOP BAR ============ -->
+<div class="topbar">
+  <div class="container d-flex justify-content-between align-items-center">
+    <div class="topbar-left">
+      <a href="tel:0970170272"><i class="bi bi-telephone-fill"></i> 09 701 702 72</a>
+      <a href="mailto:souscription@cfassurances.com" class="d-none d-md-inline"><i class="bi bi-envelope-fill"></i> souscription@cfassurances.com</a>
+    </div>
+    <div class="topbar-right d-none d-md-flex">
+      <a href="espace-client.html"><i class="bi bi-grid-fill"></i> Espace client</a>
+      <a href="mon-compte.html"><i class="bi bi-person-fill"></i> Mon compte</a>
+      <a href="declarer-sinistre.html"><i class="bi bi-exclamation-triangle-fill"></i> Sinistre</a>
+    </div>
+  </div>
+</div>
+
+<!-- ============ MAIN HEADER ============ -->
+<header class="site-header sticky-top">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <img src="assets/images/logo_assurances_alexandre.png.webp" alt="Assurance Alexandre" height="46" width="190">
+    </a>
+    <nav class="main-nav d-none d-xl-flex">
+      <ul class="nav-list">
+         
+        <li class="has-mega">
+          <a href="nos-assurances.html" class="active">Nos Assurances <i class="bi bi-chevron-down"></i></a>
+          <div class="mega">
+            <div class="mega-col">
+              <span class="mega-title">Nos produits</span>
+              <a href="pack-essentiel.html"><strong>Pack L'Essentiel</strong><small>Foires & Marchés – 59 €/an</small></a>
+              <a href="rc-maneges-categorie-1.html"><strong>RC Manèges Cat. 1</strong><small>219 €/an</small></a>
+              <a href="rc-maneges-categorie-2.html"><strong>RC Manèges Cat. 2</strong><small>519 €/an</small></a>
+            </div>
+            <div class="mega-col mega-info">
+              <span class="mega-title">Aide au choix</span>
+              <a href="comparateur-garanties.html">Comparateur des garanties</a>
+              <a href="comment-ca-marche.html">Comment ça marche ?</a>
+            </div>
+          </div>
+        </li>
+        <li><a href="comment-ca-marche.html">Comment ça marche ?</a></li>
+        <li><a href="guides-conseils.html">Guides & Conseils</a></li>
+        <li><a href="le-cabinet.html">Le Cabinet</a></li>
+        <li><a href="contact.html">Contact</a></li><li><a href="faq.html">Faq</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions d-flex align-items-center">
+      <a href="panier" class="action-icon cart" aria-label="Panier">
+        <i class="bi bi-cart3"></i>
+        <span class="cart-count">0</span>
+      </a>
+      <a href="nos-assurances.html" class="btn btn-orange btn-cta d-none d-sm-inline-flex">Obtenir mon assurance</a>
+      <button class="nav-toggle d-xl-none" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-label="Menu">
+        <i class="bi bi-list"></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MOBILE MENU ============ -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu">
+  <div class="offcanvas-header">
+    <img src="assets/images/logo_assurances_alexandre.png.webp" alt="Assurance Alexandre" height="38" width="200">
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body">
+    <ul class="mobile-nav">
+       
+      <li><a href="nos-assurances.html">Nos Assurances</a></li>
+      <li class="sub"><a href="pack-essentiel.html">Pack L'Essentiel – 59 €/an</a></li>
+      <li class="sub"><a href="rc-maneges-categorie-1.html">RC Manèges Cat. 1 – 219 €/an</a></li>
+      <li class="sub"><a href="rc-maneges-categorie-2.html">RC Manèges Cat. 2 – 519 €/an</a></li>
+      <li class="sub"><a href="comparateur-garanties.html">Comparateur des garanties</a></li>
+      <li><a href="comment-ca-marche.html">Comment ça marche ?</a></li>
+      <li><a href="guides-conseils.html">Guides & Conseils</a></li>
+      <li><a href="le-cabinet.html">Le Cabinet</a></li>
+      <li><a href="espace-client.html">Espace client</a></li>
+      <li><a href="declarer-sinistre.html">Déclarer un sinistre</a></li>
+      <li><a href="contact.html">Contact</a></li><li><a href="faq.html">Faq</a></li>
+    </ul>
+    <a href="nos-assurances.html" class="btn btn-orange w-100 mt-3">Obtenir mon assurance</a>
+  </div>
+</div>
+
+<!-- ============ INNER HERO (compact + small image right) ============ -->
+<section class="inner-hero">
+  <div class="hero-shape"></div>
+  <div class="container">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html" style="color:var(--green);">Accueil</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Nos Assurances</li>
+      </ol>
+    </nav>
+    <div class="row align-items-center g-4">
+      <div class="col-lg-8">
+        <span class="eyebrow">Solutions RC Pro</span>
+        <h1>Des assurances pensées pour les professionnels des foires et marchés</h1>
+        <p class="hero-lead">Marchands forains, exploitants de manèges, professionnels non sédentaires : trouvez la couverture adaptée à votre activité, avec un interlocuteur unique et une souscription en ligne.</p>
+      </div>
+      <div class="col-lg-4">
+        <div class="inner-hero-img img-placeholder">
+          <i class="bi bi-image"></i>
+          <span>Foire & marché</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INTRO ============ -->
+<section class="about" style="padding:60px 0;">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <span class="eyebrow">Pourquoi une RC Pro ?</span>
+        <h2 class="about-title">La responsabilité civile professionnelle, socle de votre activité foraine</h2>
+        <p class="text-muted">L'activité de commerçant non sédentaire ou d'exploitant de manège expose à des risques de dommages causés aux tiers : clients, passants, biens publics ou privés. Une assurance responsabilité civile professionnelle couvre les conséquences pécuniaires de ces dommages lorsqu'ils surviennent dans le cadre de votre activité.</p>
+        <p class="text-muted">Les communes exigent fréquemment une attestation d'assurance pour l'occupation du domaine public ou un emplacement sur les marchés. Être couvert n'est donc pas seulement une prudence : c'est souvent une condition d'accès à votre emplacement.</p>
+      </div>
+      <div class="col-lg-6">
+        <div class="img-placeholder" style="height:300px;border-radius:14px;"><i class="bi bi-image"></i><span>Marché forain</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ THREE PRODUCTS ============ -->
+<section class="products" style="padding:60px 0;">
+  <div class="container">
+    <div class="section-head text-center">
+      <span class="eyebrow">Nos trois solutions</span>
+      <h2>Choisissez selon votre activité</h2>
+    </div>
+    <div class="row g-4 align-items-stretch">
+      <div class="col-lg-5">
+        <article class="product-feature">
+          <span class="pf-badge">Foires & Marchés</span>
+          <h3>Pack L'Essentiel</h3>
+          <div class="pf-price"><span class="cur">€</span>59<small>TTC / an</small></div>
+          <ul>
+            <li><i class="bi bi-check-lg"></i> Risque locatif</li>
+            <li><i class="bi bi-check-lg"></i> Défense et recours</li>
+            <li><i class="bi bi-check-lg"></i> Interlocuteur unique</li>
+            <li><i class="bi bi-check-lg"></i> Souscription en ligne</li>
+          </ul>
+          <a href="pack-essentiel.html" class="btn btn-orange w-100">Découvrir le Pack L'Essentiel</a>
+        </article>
+      </div>
+      <div class="col-lg-7">
+        <div class="row g-4 h-100">
+          <div class="col-md-6">
+            <article class="product-card">
+              <span class="pc-tag">Manèges</span>
+              <h3>RC Manèges<br>Catégorie 1</h3>
+              <div class="pc-price">219 €<small>TTC / an</small></div>
+              <ul>
+                <li>Dommages corporels</li>
+                <li>Faute inexcusable</li>
+                <li>Défense et recours</li>
+              </ul>
+              <a href="rc-maneges-categorie-1.html" class="link-more">Découvrir <i class="bi bi-arrow-right"></i></a>
+            </article>
+          </div>
+          <div class="col-md-6">
+            <article class="product-card accent">
+              <span class="pc-tag">Manèges</span>
+              <h3>RC Manèges<br>Catégorie 2</h3>
+              <div class="pc-price">519 €<small>TTC / an</small></div>
+              <ul>
+                <li>Dommages corporels</li>
+                <li>Faute inexcusable</li>
+                <li>Aucune exclusion</li>
+              </ul>
+              <a href="rc-maneges-categorie-2.html" class="link-more">Découvrir <i class="bi bi-arrow-right"></i></a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-4">
+      <a href="comparateur-garanties.html" class="btn btn-outline-green px-4">Comparer les garanties en détail</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BENEFITS ============ -->
+<section class="steps" style="padding:60px 0;background:var(--bg-light);">
+  <div class="container">
+    <div class="section-head text-center">
+      <span class="eyebrow">Les avantages</span>
+      <h2>Ce que vous apporte Assurance Alexandre</h2>
+    </div>
+    <div class="row g-4 text-center">
+      <div class="col-md-3"><i class="bi bi-person-badge" style="font-size:2rem;color:var(--orange);"></i><h3 style="font-size:1rem;margin-top:12px;">Interlocuteur unique</h3><p style="font-size:.85rem;color:var(--muted);">Un conseiller dédié pour votre activité.</p></div>
+      <div class="col-md-3"><i class="bi bi-clock-history" style="font-size:2rem;color:var(--orange);"></i><h3 style="font-size:1rem;margin-top:12px;">Attestation rapide</h3><p style="font-size:.85rem;color:var(--muted);">Délivrance sous 24h ouvrées, selon conditions.</p></div>
+      <div class="col-md-3"><i class="bi bi-lock" style="font-size:2rem;color:var(--orange);"></i><h3 style="font-size:1rem;margin-top:12px;">Paiement sécurisé</h3><p style="font-size:.85rem;color:var(--muted);">Souscription 100 % en ligne.</p></div>
+      <div class="col-md-3"><i class="bi bi-graph-up-arrow" style="font-size:2rem;color:var(--orange);"></i><h3 style="font-size:1rem;margin-top:12px;">Tarif dégressif</h3><p style="font-size:.85rem;color:var(--muted);">Selon le nombre de manèges (hors Pack).</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BAND ============ -->
+<section class="cta-band" style="background:linear-gradient(135deg,#b9c4bc 0%,#d7ded9 100%);">
+  <div class="cta-overlay"></div>
+  <div class="container position-relative text-center">
+    <h2>Prêt à souscrire ou besoin d'un conseil ?</h2>
+    <p>Notre équipe vous accompagne dans le choix de votre couverture.</p>
+    <div class="cta-buttons">
+      <a href="contact.html" class="btn btn-orange px-4">Contactez-nous</a>
+      <a href="tel:0970170272" class="btn btn-ghost px-4">09 701 702 72</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="client-faq" style="padding:60px 0;">
+  <div class="container" style="max-width:820px;">
+    <span class="eyebrow text-center d-block">FAQ</span>
+    <h2 class="text-center mb-4">Questions fréquentes sur nos assurances</h2>
+    <div class="accordion" id="faqNos">
+      <div class="accordion-item">
+        <h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq1">Quelle assurance pour un marchand forain sur les marchés ?</button></h3>
+        <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqNos"><div class="accordion-body">Le Pack L'Essentiel est conçu pour les professionnels des foires et marchés. Il couvre le risque locatif et inclut la défense et recours. Les garanties détaillées sont à confirmer auprès de nos conseillers.</div></div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq2">Quelle différence entre RC Manèges Catégorie 1 et 2 ?</button></h3>
+        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqNos"><div class="accordion-body">Les deux formules couvrent les dommages corporels et la faute inexcusable. La Catégorie 2 est présentée sans exclusion. Le détail des garanties et conditions est à confirmer avec le cabinet.</div></div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq3">Puis-je assurer plusieurs manèges avec un tarif dégressif ?</button></h3>
+        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqNos"><div class="accordion-body">Oui, un tarif dégressif s'applique selon le nombre de manèges, hors Pack L'Essentiel. Contactez-nous pour obtenir une proposition adaptée.</div></div>
+      </div>
+    </div>
+    <div class="text-center mt-4"><a href="faq.html" class="btn btn-outline-green">Voir toutes les questions</a></div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <img src="assets/images/logo_assurances_alexandre.png.webp" alt="Assurance Alexandre" height="40" width="200" class="mb-3">
+        <p>Spécialiste de l'assurance RC Pro pour les commerçants non sédentaires et les forains.</p>
+        <p class="ft-contact"><i class="bi bi-telephone"></i> 09 701 702 72<br><i class="bi bi-envelope"></i> souscription@cfassurances.com</p>
+      </div>
+      <div class="col-lg-2 col-md-4"><h4>Nos assurances</h4><ul><li><a href="pack-essentiel.html">Pack L'Essentiel</a></li><li><a href="rc-maneges-categorie-1.html">RC Manèges Cat. 1</a></li><li><a href="rc-maneges-categorie-2.html">RC Manèges Cat. 2</a></li><li><a href="comparateur-garanties.html">Comparateur</a></li></ul></div>
+      <div class="col-lg-2 col-md-4"><h4>Informations</h4><ul><li><a href="le-cabinet.html">Le Cabinet</a></li><li><a href="comment-ca-marche.html">Comment ça marche ?</a></li><li><a href="guides-conseils.html">Guides & Conseils</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
+      <div class="col-lg-2 col-md-4"><h4>Espace client</h4><ul><li><a href="espace-client.html">Espace client</a></li><li><a href="espace-client.html">Mon compte</a></li><li><a href="declarer-sinistre.html">Déclarer un sinistre</a></li><li><a href="contact.html">Contact</a></li><li><a href="faq.html">Faq</a></li></ul></div>
+      <div class="col-lg-2"><h4>Légal</h4><ul><li>ORIAS 13003987</li><li>SIREN 790 883 839</li><li>CF Assurance – SASU</li></ul></div>
+    </div>
+    <hr>
+    <div class="ft-bottom"><span>© 2026 Assurance Alexandre – CF Assurance. Tous droits réservés. · <span> </span></span><span><a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Politique de confidentialité</a></span></div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

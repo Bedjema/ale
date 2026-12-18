@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RC locative : ce que couvre vraiment votre assurance | Assurance Alexandre</title>
+  <meta name="description" content="Guide pratique sur la responsabilité civile locative : obligations du locataire, risques locatifs, recours des voisins et des tiers, ce qui est couvert et ce qui ne l'est pas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <style>
+    /* ===== COMPACT INNER HERO (page-scoped) ===== */
+    .inner-hero { position: relative; background: var(--bg-light); padding: 32px 0 40px; overflow: hidden; }
+    .inner-hero .hero-shape { position: absolute; top: 0; right: 0; width: 34%; height: 100%; background: var(--green); clip-path: polygon(28% 0, 100% 0, 100% 100%, 0 100%); }
+    .inner-hero .container { position: relative; z-index: 2; }
+    .inner-hero h1 { font-size: clamp(1.5rem, 2.3vw, 2rem); line-height: 1.18; margin-bottom: 10px; max-width: 700px; }
+    .inner-hero .hero-lead { font-size: .92rem; max-width: 560px; margin-bottom: 0; }
+    .inner-hero .eyebrow { margin-bottom: 4px; font-size: .72rem; }
+    .inner-hero .breadcrumb { font-size: .78rem; margin-bottom: 10px; }
+    .inner-hero-img { height: 150px; border-radius: 12px; box-shadow: 0 16px 32px -18px rgba(20,75,36,.4); }
+    .inner-hero-img i { font-size: 1.5rem; }
+    .inner-hero-img span { font-size: .6rem; }
+    @media (max-width: 991px) {
+      .inner-hero { padding: 24px 0 30px; }
+      .inner-hero .hero-shape { width: 100%; height: 42%; bottom: 0; top: auto; clip-path: none; opacity: .1; }
+      .inner-hero h1 { font-size: 1.4rem; }
+      .inner-hero-img { height: 120px; margin-top: 16px; }
+    }
+
+    /* ===== ARTICLE LAYOUT ===== */
+    .article-body { font-size: .95rem; color: var(--ink); }
+    .article-body h2 { font-size: 1.35rem; margin-top: 38px; margin-bottom: 14px; padding-top: 8px; border-top: 2px solid var(--green-soft); }
+    .article-body h3 { font-size: 1.08rem; margin-top: 24px; margin-bottom: 10px; color: var(--green); }
+    .article-body p { margin-bottom: 16px; color: #3a4640; }
+    .article-body ul { margin-bottom: 18px; padding-left: 0; list-style: none; }
+    .article-body ul li { padding: 6px 0 6px 26px; position: relative; font-size: .92rem; }
+    .article-body ul li::before { content: "✓"; position: absolute; left: 0; color: var(--orange); font-weight: 700; }
+    .article-body .callout { background: var(--green-soft); border-left: 4px solid var(--green); border-radius: 8px; padding: 18px 20px; margin: 22px 0; font-size: .9rem; }
+    .article-body .callout strong { color: var(--green); }
+    .article-body .callout-warn { background: #fff3e0; border-left: 4px solid var(--orange); border-radius: 8px; padding: 18px 20px; margin: 22px 0; font-size: .9rem; }
+    .article-body .callout-warn strong { color: #b45f06; }
+
+    /* ===== TOC ===== */
+    .toc-box { background: var(--bg-neutral); border: 1px solid var(--border); border-radius: 12px; padding: 22px 24px; margin-bottom: 30px; }
+    .toc-box h4 { font-size: .82rem; text-transform: uppercase; letter-spacing: .08em; color: var(--orange); margin-bottom: 12px; }
+    .toc-box ol { margin: 0; padding-left: 18px; }
+    .toc-box li { margin-bottom: 8px; font-size: .88rem; }
+    .toc-box a { color: var(--green); font-weight: 600; }
+    .toc-box a:hover { color: var(--orange); }
+
+    /* ===== RELATED ARTICLES ===== */
+    .related-card { display: flex; gap: 14px; background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 14px; transition: .2s; }
+    .related-card:hover { border-color: var(--orange); }
+    .related-card .rc-img { width: 80px; height: 80px; border-radius: 8px; flex-shrink: 0; }
+    .related-card h4 { font-size: .9rem; margin-bottom: 4px; line-height: 1.3; }
+    .related-card small { font-size: .72rem; color: var(--muted); }
+
+    /* ===== PRODUCT CTA CARD ===== */
+    .product-cta-card { background: var(--green); color: #fff; border-radius: 14px; padding: 28px; }
+    .product-cta-card h3 { color: #fff; font-size: 1.15rem; margin-bottom: 8px; }
+    .product-cta-card p { color: rgba(255,255,255,.82); font-size: .88rem; margin-bottom: 18px; }
+    .product-cta-card .price { font-size: 1.8rem; font-weight: 800; margin-bottom: 16px; }
+    .product-cta-card .price small { font-size: .72rem; font-weight: 500; opacity: .75; margin-left: 4px; }
+  </style>
+</head>
+<body>
+
+<!-- ============ TOP BAR ============ -->
+<div class="topbar">
+  <div class="container d-flex justify-content-between align-items-center">
+    <div class="topbar-left">
+      <a href="tel:0970170272"><i class="bi bi-telephone-fill"></i> 09 701 702 72</a>
+      <a href="mailto:souscription@cfassurances.com" class="d-none d-md-inline"><i class="bi bi-envelope-fill"></i> souscription@cfassurances.com</a>
+    </div>
+    <div class="topbar-right d-none d-md-flex">
+      <a href="espace-client.html"><i class="bi bi-grid-fill"></i> Espace client</a>
+      <a href="mon-compte.html"><i class="bi bi-person-fill"></i> Mon compte</a>
+      <a href="declarer-sinistre.html"><i class="bi bi-exclamation-triangle-fill"></i> Sinistre</a>
+    </div>
+  </div>
+</div>
+
+<!-- ============ MAIN HEADER ============ -->
+<header class="site-header sticky-top">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <img src="assets/images/logo_assurances_alexandre.png.webp" alt="Assurance Alexandre" height="46" width="190">
+    </a>
+    <nav class="main-nav d-none d-xl-flex">
+      <ul class="nav-list">
+         
+        <li class="has-mega">
+          <a href="nos-assurances.html">Nos Assurances <i class="bi bi-chevron-down"></i></a>
+          <div class="mega">
+            <div class="mega-col">
+              <span class="mega-title">Nos produits</span>
+              <a href="pack-essentiel.html"><strong>Pack L'Essentiel</strong><small>Foires & Marchés – 59 €/an</small></a>
+              <a href="rc-maneges-categorie-1.html"><strong>RC Manèges Cat. 1</strong><small>219 €/an</small></a>
+              <a href="rc-maneges-categorie-2.html"><strong>RC Manèges Cat. 2</strong><small>519 €/an</small></a>
+            </div>
+            <div class="mega-col mega-info">
+              <span class="mega-title">Aide au choix</span>
+              <a href="comparateur-garanties.html">Comparateur des garanties</a>
+              <a href="comment-ca-marche.html">Comment ça marche ?</a>
+            </div>
+          </div>
+        </li>
+        <li><a href="comment-ca-marche.html">Comment ça marche ?</a></li>
+        <li><a href="guides-conseils.html" class="active">Guides & Conseils</a></li>
+        <li><a href="le-cabinet.html">Le Cabinet</a></li>
+        <li><a href="contact.html">Contact</a></li><li><a href="faq.html">Faq</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions d-flex align-items-center">
+      <a href="panier" class="action-icon cart" aria-label="Panier">
+        <i class="bi bi-cart3"></i>
+        <span class="cart-count">0</span>
+      </a>
+      <a href="nos-assurances.html" class="btn btn-orange btn-cta d-none d-sm-inline-flex">Obtenir mon assurance</a>
+      <button class="nav-toggle d-xl-none" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-label="Menu">
+        <i class="bi bi-list"></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MOBILE MENU ============ -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu">
+  <div class="offcanvas-header">
+    <img src="assets/images/logo_assurances_alexandre.png.webp" alt="Assurance Alexandre" height="38" width="200">
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body">
+    <ul class="mobile-nav">
+       
+      <li><a href="nos-assurances.html">Nos Assurances</a></li>
+      <li class="sub"><a href="pack-essentiel.html">Pack L'Essentiel – 59 €/an</a></li>
+      <li class="sub"><a href="rc-maneges-categorie-1.html">RC Manèges Cat. 1 – 219 €/an</a></li>
+      <li class="sub"><a href="rc-maneges-categorie-2.html">RC Manèges Cat. 2 – 519 €/an</a></li>
+      <li class="sub"><a href="comparateur-garanties.html">Comparateur des garanties</a></li>
+      <li><a href="comment-ca-marche.html">Comment ça marche ?</a></li>
+      <li><a href="guides-conseils.html">Guides & Conseils</a></li>
+      <li><a href="le-cabinet.html">Le Cabinet</a></li>
+      <li><a href="espace-client.html">Espace client</a></li>
+      <li><a href="declarer-sinistre.html">Déclarer un sinistre</a></li>
+      <li><a href="contact.html">Contact</a></li><li><a href="faq.html">Faq</a></li>
+    </ul>
+    <a href="nos-assurances.html" class="btn btn-orange w-100 mt-3">Obtenir mon assurance</a>
+  </div>
+</div>
+
+<!-- ============ INNER HERO ============ -->
+<section class="inner-hero">
+  <div class="hero-shape"></div>
+  <div class="container">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html" style="color:var(--green);">Accueil</a></li>
+        <li class="breadcrumb-item"><a href="guides-conseils.html" style="color:var(--green);">Guides & Conseils</a></li>
+        <li class="breadcrumb-item active" aria-current="page">RC locative</li>
+      </ol>
+    </nav>
+    <div class="row align-items-center g-4">
+      <div class="col-lg-8">
+        <span class="eyebrow">Responsabilité</span>
+        <h1>RC locative : ce que couvre vraiment votre assurance</h1>
+        <p class="hero-lead">Obligations du locataire, risques locatifs, recours des voisins et des tiers : comprendre ce que votre assurance habitation couvre réellement.</p>
+      </div>
+      <div class="col-lg-4">
+        <div class="inner-hero-img img-placeholder">
+          <i class="bi bi-image"></i>
+          <span>Logement & assurance</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ARTICLE BODY ============ -->
+<section style="padding:50px 0 60px;">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-8">
+        <div class="article-body">
+
+          <p>La responsabilité civile locative est souvent résumée à une simple « assurance habitation ». En réalité, elle recouvre des garanties distinctes, avec des périmètres précis et des limites qu'il faut connaître. Cet article fait le point sur ce que couvre réellement votre contrat, et ce qu'il ne couvre pas.</p>
+
+          <div class="callout">
+            <strong>À retenir :</strong> en tant que locataire, vous avez l'obligation de souscrire une assurance couvrant au minimum les <strong>risques locatifs</strong> (incendie, explosion, dégât des eaux). Cette garantie couvre les dommages causés au logement loué, mais <strong>pas les dommages causés aux voisins</strong> ni <strong>vos biens personnels</strong> [citation:12].
+          </div>
+
+          <!-- TOC -->
+          <div class="toc-box">
+            <h4>Sommaire</h4>
+            <ol>
+              <li><a href="#section-1">Qu'est-ce que la responsabilité civile locative ?</a></li>
+              <li><a href="#section-2">Ce que couvre la garantie risques locatifs</a></li>
+              <li><a href="#section-3">Ce que la RC locative ne couvre pas</a></li>
+              <li><a href="#section-4">Les garanties complémentaires utiles</a></li>
+              <li><a href="#section-5">En résumé</a></li>
+            </ol>
+          </div>
+
+          <h2 id="section-1">1. Qu'est-ce que la responsabilité civile locative ?</h2>
+          <p>La responsabilité civile locative est la responsabilité du locataire envers le propriétaire pour les dommages causés au logement loué pendant la durée du bail. Elle découle du contrat de bail et des principes de responsabilité civile définis par le Code civil [citation:14].</p>
+          <p>Concrètement, si un incendie, une explosion ou un dégât des eaux survient dans votre logement et endommage celui-ci, vous êtes responsable envers le propriétaire. L'assurance risques locatifs prend le relais et indemnise le propriétaire à votre place [citation:14].</p>
+          <p>Cette obligation d'assurance pèse sur le locataire d'un bail d'habitation (y compris un bail mobilité). Le propriétaire peut exiger une attestation d'assurance lors de la remise des clés, puis chaque année [citation:12].</p>
+
+          <div class="callout-warn">
+            <strong>Attention :</strong> si vous ne fournissez pas votre attestation d'assurance, le propriétaire peut soit <strong>résilier le bail</strong>, soit <strong>souscrire une assurance pour votre compte</strong> et se faire rembourser [citation:12].
+          </div>
+
+          <h2 id="section-2">2. Ce que couvre la garantie risques locatifs</h2>
+          <p>La garantie risques locatifs est la garantie minimale obligatoire. Elle couvre les dommages causés au logement loué par :</p>
+          <ul>
+            <li>Un incendie</li>
+            <li>Une explosion</li>
+            <li>Un dégât des eaux</li>
+          </ul>
+          <p>Cette garantie est systématiquement incluse dans les contrats multirisques habitation [citation:14]. Elle indemnise le propriétaire pour les dommages dont vous êtes responsable.</p>
+          <p>La garantie responsabilité civile de l'occupant couvre également les dommages causés aux voisins ou à la copropriété lorsque l'incendie ou le dégât des eaux part de votre logement [citation:11].</p>
+
+          <h2 id="section-3">3. Ce que la RC locative ne couvre pas</h2>
+          <p>La responsabilité civile locative a un périmètre limité. Trois exclusions importantes doivent être connues :</p>
+
+          <h3>Les dommages causés aux voisins</h3>
+          <p>La garantie risques locatifs ne couvre que les dommages causés au <strong>logement loué</strong>. Si le sinistre s'étend au-delà (voisins, parties communes), vous devez souscrire la garantie <strong>« recours des voisins et des tiers »</strong>. Cette garantie est <strong>facultative</strong>, mais souvent intégrée aux contrats multirisques [citation:12][citation:14].</p>
+
+          <h3>Vos biens personnels</h3>
+          <p>La garantie risques locatifs ne couvre pas vos meubles, vos effets personnels ou vos biens. Pour les protéger, vous devez souscrire une assurance complémentaire de type <strong>multirisques habitation</strong>, qui est facultative [citation:12].</p>
+
+          <h3>Les dommages liés à une activité professionnelle</h3>
+          <p>La garantie responsabilité civile habitation ne couvre pas les dommages causés dans le cadre d'une activité professionnelle ou impliquant du matériel professionnel. Dès qu'un sinistre concerne le cadre professionnel, il relève d'une assurance adaptée [citation:11].</p>
+
+          <div class="callout">
+            <strong>Bon à savoir :</strong> si vous exercez une activité professionnelle depuis votre logement (stockage de marchandises, matériel, etc.), vérifiez que votre contrat couvre bien ce usage. À défaut, une assurance professionnelle distincte est nécessaire.
+          </div>
+
+          <h2 id="section-4">4. Les garanties complémentaires utiles</h2>
+          <p>Au-delà de la garantie minimale obligatoire, plusieurs garanties facultatives permettent d'étendre votre protection [citation:5] :</p>
+
+          <h3>Recours des voisins et des tiers</h3>
+          <p>Cette garantie indemnise les voisins ou tiers pour les dommages causés par un sinistre provenant de votre logement (incendie, fuite, chute d'un élément). Elle prend en charge les dégâts chez les autres, mais pas vos biens personnels [citation:5].</p>
+
+          <h3>Multirisques habitation</h3>
+          <p>Cette assurance complémentaire couvre vos biens personnels (mobilier, électroménager, etc.) en cas de sinistre. Elle est facultative mais vivement recommandée [citation:12].</p>
+
+          <h3>Protection juridique</h3>
+          <p>Cette garantie prend en charge vos frais de défense ou de prestations juridiques en cas de litige lié à votre habitation (voisinage, propriétaire, prestataires) [citation:5].</p>
+
+          <h2 id="section-5">5. En résumé</h2>
+          <p>La responsabilité civile locative est une obligation pour tout locataire. Elle couvre les dommages causés au logement loué par incendie, explosion ou dégât des eaux. En revanche, elle ne couvre ni les dommages causés aux voisins, ni vos biens personnels, ni les dommages liés à une activité professionnelle. Pour une protection complète, il est recommandé de souscrire une assurance multirisque habitation incluant la garantie « recours des voisins et des tiers ».</p>
+
+          <p style="font-size:.8rem;color:var(--muted);margin-top:24px;"><i class="bi bi-info-circle"></i> Cet article fournit des repères pratiques à partir de sources publiques. Il ne constitue pas un conseil juridique. Les obligations légales et réglementaires applicables à votre situation doivent être vérifiées auprès des autorités compétentes.</p>
+        </div>
+
+        <!-- RELATED ARTICLES -->
+        <div style="margin-top:48px;padding-top:30px;border-top:1px solid var(--border);">
+          <span class="eyebrow">Articles liés</span>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <a href="article-obligations-assurance-marches.html" class="related-card text-decoration-none">
+                <div class="rc-img img-placeholder"><i class="bi bi-image"></i></div>
+                <div>
+                  <h4>Assurance obligatoire pour les marchands forains</h4>
+                  <small>Obligations</small>
+                </div>
+              </a>
+            </div>
+            <div class="col-md-6">
+              <a href="article-controle-technique-maneges.html" class="related-card text-decoration-none">
+                <div class="rc-img img-placeholder"><i class="bi bi-image"></i></div>
+                <div>
+                  <h4>Contrôle technique des manèges : ce qu'il faut savoir</h4>
+                  <small>Réglementation</small>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SIDEBAR -->
+      <div class="col-lg-4">
+        <div class="product-cta-card">
+          <span class="pf-badge" style="background:var(--orange);">Foires & Marchés</span>
+          <h3 style="margin-top:14px;">Pack L'Essentiel</h3>
+          <p>L'assurance RC Pro dédiée aux marchands forains. Risque locatif et défense et recours inclus.</p>
+          <div class="price">59 €<small>TTC / an</small></div>
+          <a href="pack-essentiel.html" class="btn btn-orange w-100">Découvrir le Pack L'Essentiel</a>
+        </div>
+
+        <div style="margin-top:20px;background:var(--bg-neutral);border:1px solid var(--border);border-radius:12px;padding:20px;">
+          <span class="eyebrow" style="font-size:.68rem;">Aide au choix</span>
+          <p style="font-size:.85rem;color:var(--muted);margin-bottom:12px;">Vous hésitez entre les formules ? Comparez les garanties en un coup d'œil.</p>
+          <a href="comparateur-garanties.html" class="link-more" style="font-size:.85rem;">Voir le comparateur <i class="bi bi-arrow-right"></i></a>
+        </div>
+
+        <div style="margin-top:20px;background:var(--bg-neutral);border:1px solid var(--border);border-radius:12px;padding:20px;">
+          <span class="eyebrow" style="font-size:.68rem;">Besoin d'aide ?</span>
+          <p style="font-size:.85rem;color:var(--muted);margin-bottom:12px;">Nos conseillers vous accompagnent dans le choix de votre couverture.</p>
+          <a href="contact.html" class="btn btn-outline-green w-100" style="font-size:.85rem;">Contactez-nous</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="cta-band" style="background:linear-gradient(135deg,#b9c4bc 0%,#d7ded9 100%);">
+  <div class="cta-overlay"></div>
+  <div class="container position-relative text-center">
+    <h2>Une question sur votre assurance habitation ou professionnelle ?</h2>
+    <p>Nos conseillers vous répondent et vous orientent vers la solution adaptée.</p>
+    <div class="cta-buttons">
+      <a href="contact.html" class="btn btn-orange px-4">Contactez-nous</a>
+      <a href="tel:0970170272" class="btn btn-ghost px-4">09 701 702 72</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <img src="assets/images/logo_assurances_alexandre.png.webp" alt="Assurance Alexandre" height="40" width="200" class="mb-3">
+        <p>Spécialiste de l'assurance RC Pro pour les commerçants non sédentaires et les forains.</p>
+        <p class="ft-contact"><i class="bi bi-telephone"></i> 09 701 702 72<br><i class="bi bi-envelope"></i> souscription@cfassurances.com</p>
+      </div>
+      <div class="col-lg-2 col-md-4"><h4>Nos assurances</h4><ul><li><a href="pack-essentiel.html">Pack L'Essentiel</a></li><li><a href="rc-maneges-categorie-1.html">RC Manèges Cat. 1</a></li><li><a href="rc-maneges-categorie-2.html">RC Manèges Cat. 2</a></li><li><a href="comparateur-garanties.html">Comparateur</a></li></ul></div>
+      <div class="col-lg-2 col-md-4"><h4>Informations</h4><ul><li><a href="le-cabinet.html">Le Cabinet</a></li><li><a href="comment-ca-marche.html">Comment ça marche ?</a></li><li><a href="guides-conseils.html">Guides & Conseils</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
+      <div class="col-lg-2 col-md-4"><h4>Espace client</h4><ul><li><a href="espace-client.html">Espace client</a></li><li><a href="espace-client.html">Mon compte</a></li><li><a href="declarer-sinistre.html">Déclarer un sinistre</a></li><li><a href="contact.html">Contact</a></li><li><a href="faq.html">Faq</a></li></ul></div>
+      <div class="col-lg-2"><h4>Légal</h4><ul><li>ORIAS 13003987</li><li>SIREN 790 883 839</li><li>CF Assurance – SASU</li></ul></div>
+    </div>
+    <hr>
+    <div class="ft-bottom"><span>© 2026 Assurance Alexandre – CF Assurance. Tous droits réservés. · <span> </span></span><span><a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Politique de confidentialité</a></span></div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

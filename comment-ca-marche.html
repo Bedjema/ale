@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comment ça marche ? – Souscription en 3 étapes | Assurance Alexandre</title>
+  <meta name="description" content="Découvrez comment souscrire votre assurance RC Pro en 3 étapes : choisissez votre formule, complétez votre souscription, recevez votre attestation sous 24h ouvrées.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <style>
+    /* ===== COMPACT INNER HERO (page-scoped) ===== */
+    .inner-hero { position: relative; background: var(--bg-light); padding: 32px 0 40px; overflow: hidden; }
+    .inner-hero .hero-shape { position: absolute; top: 0; right: 0; width: 34%; height: 100%; background: var(--green); clip-path: polygon(28% 0, 100% 0, 100% 100%, 0 100%); }
+    .inner-hero .container { position: relative; z-index: 2; }
+    .inner-hero h1 { font-size: clamp(1.5rem, 2.3vw, 2rem); line-height: 1.18; margin-bottom: 10px; max-width: 620px; }
+    .inner-hero .hero-lead { font-size: .92rem; max-width: 520px; margin-bottom: 0; }
+    .inner-hero .eyebrow { margin-bottom: 4px; font-size: .72rem; }
+    .inner-hero .breadcrumb { font-size: .78rem; margin-bottom: 10px; }
+    .inner-hero-img { height: 150px; border-radius: 12px; box-shadow: 0 16px 32px -18px rgba(20,75,36,.4); }
+    .inner-hero-img i { font-size: 1.5rem; }
+    .inner-hero-img span { font-size: .6rem; }
+    @media (max-width: 991px) {
+      .inner-hero { padding: 24px 0 30px; }
+      .inner-hero .hero-shape { width: 100%; height: 42%; bottom: 0; top: auto; clip-path: none; opacity: .1; }
+      .inner-hero h1 { font-size: 1.4rem; }
+      .inner-hero-img { height: 120px; margin-top: 16px; }
+    }
+
+    /* ===== STEP CARDS (visually rich) ===== */
+    .step-card { background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 32px 28px; height: 100%; position: relative; transition: .25s; }
+    .step-card:hover { border-color: var(--orange); box-shadow: 0 22px 44px -28px rgba(20,75,36,.45); transform: translateY(-3px); }
+    .step-card .step-icon { width: 64px; height: 64px; border-radius: 50%; background: var(--green-soft); color: var(--green); display: flex; align-items: center; justify-content: center; font-size: 1.6rem; margin-bottom: 18px; }
+    .step-card .step-label { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--orange); margin-bottom: 6px; }
+    .step-card h3 { font-size: 1.15rem; margin-bottom: 10px; }
+    .step-card p { font-size: .88rem; color: var(--muted); margin: 0; }
+    .step-card .step-num-badge { position: absolute; top: 20px; right: 20px; font-size: 2.6rem; font-weight: 800; color: var(--green-soft); line-height: 1; }
+
+    /* ===== 24H HIGHLIGHT ===== */
+    .highlight-24h { background: var(--green); color: #fff; border-radius: 14px; padding: 36px 32px; display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+    .highlight-24h .h-icon { width: 72px; height: 72px; border-radius: 50%; background: rgba(255,255,255,.12); display: flex; align-items: center; justify-content: center; font-size: 2rem; color: var(--orange); flex-shrink: 0; }
+    .highlight-24h h3 { color: #fff; font-size: 1.3rem; margin-bottom: 6px; }
+    .highlight-24h p { color: rgba(255,255,255,.82); font-size: .9rem; margin: 0; }
+    @media (max-width: 767px) {
+      .highlight-24h { padding: 28px 22px; gap: 16px; }
+      .highlight-24h .h-icon { width: 56px; height: 56px; font-size: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ============ TOP BAR ============ -->
+<div class="topbar">
+  <div class="container d-flex justify-content-between align-items-center">
+    <div class="topbar-left">
+      <a href="tel:0970170272"><i class="bi bi-telephone-fill"></i> 09 701 702 72</a>
+      <a href="mailto:souscription@cfassurances.com" class="d-none d-md-inline"><i class="bi bi-envelope-fill"></i> souscription@cfassurances.com</a>
+    </div>
+    <div class="topbar-right d-none d-md-flex">
+      <a href="espace-client.html"><i class="bi bi-grid-fill"></i> Espace client</a>
+      <a href="mon-compte.html"><i class="bi bi-person-fill"></i> Mon compte</a>
+      <a href="declarer-sinistre.html"><i class="bi bi-exclamation-triangle-fill"></i> Sinistre</a>
+    </div>
+  </div>
+</div>
+
+<!-- ============ MAIN HEADER ============ -->
+<header class="site-header sticky-top">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <img src="assets/images/logo_assurances_alexandre.png.webp" alt="Assurance Alexandre" height="46" width="190">
+    </a>
+    <nav class="main-nav d-none d-xl-flex">
+      <ul class="nav-list">
+         
+        <li class="has-mega">
+          <a href="nos-assurances.html">Nos Assurances <i class="bi bi-chevron-down"></i></a>
+          <div class="mega">
+            <div class="mega-col">
+              <span class="mega-title">Nos produits</span>
+              <a href="pack-essentiel.html"><strong>Pack L'Essentiel</strong><small>Foires & Marchés – 59 €/an</small></a>
+              <a href="rc-maneges-categorie-1.html"><strong>RC Manèges Cat. 1</strong><small>219 €/an</small></a>
+              <a href="rc-maneges-categorie-2.html"><strong>RC Manèges Cat. 2</strong><small>519 €/an</small></a>
+            </div>
+            <div class="mega-col mega-info">
+              <span class="mega-title">Aide au choix</span>
+              <a href="comparateur-garanties.html">Comparateur des garanties</a>
+              <a href="comment-ca-marche.html">Comment ça marche ?</a>
+            </div>
+          </div>
+        </li>
+        <li><a href="comment-ca-marche.html" class="active">Comment ça marche ?</a></li>
+        <li><a href="guides-conseils.html">Guides & Conseils</a></li>
+        <li><a href="le-cabinet.html">Le Cabinet</a></li>
+        <li><a href="contact.html">Contact</a></li><li><a href="faq.html">Faq</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions d-flex align-items-center">
+      <a href="panier" class="action-icon cart" aria-label="Panier">
+        <i class="bi bi-cart3"></i>
+        <span class="cart-count">0</span>
+      </a>
+      <a href="nos-assurances.html" class="btn btn-orange btn-cta d-none d-sm-inline-flex">Obtenir mon assurance</a>
+      <button class="nav-toggle d-xl-none" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-label="Menu">
+        <i class="bi bi-list"></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MOBILE MENU ============ -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu">
+  <div class="offcanvas-header">
+    <img src="assets/images/logo_assurances_alexandre.png.webp" alt="Assurance Alexandre" height="38" width="200">
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body">
+    <ul class="mobile-nav">
+       
+      <li><a href="nos-assurances.html">Nos Assurances</a></li>
+      <li class="sub"><a href="pack-essentiel.html">Pack L'Essentiel – 59 €/an</a></li>
+      <li class="sub"><a href="rc-maneges-categorie-1.html">RC Manèges Cat. 1 – 219 €/an</a></li>
+      <li class="sub"><a href="rc-maneges-categorie-2.html">RC Manèges Cat. 2 – 519 €/an</a></li>
+      <li class="sub"><a href="comparateur-garanties.html">Comparateur des garanties</a></li>
+      <li><a href="comment-ca-marche.html">Comment ça marche ?</a></li>
+      <li><a href="guides-conseils.html">Guides & Conseils</a></li>
+      <li><a href="le-cabinet.html">Le Cabinet</a></li>
+      <li><a href="espace-client.html">Espace client</a></li>
+      <li><a href="declarer-sinistre.html">Déclarer un sinistre</a></li>
+      <li><a href="contact.html">Contact</a></li><li><a href="faq.html">Faq</a></li>
+    </ul>
+    <a href="nos-assurances.html" class="btn btn-orange w-100 mt-3">Obtenir mon assurance</a>
+  </div>
+</div>
+
+<!-- ============ INNER HERO ============ -->
+<section class="inner-hero">
+  <div class="hero-shape"></div>
+  <div class="container">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html" style="color:var(--green);">Accueil</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Comment ça marche ?</li>
+      </ol>
+    </nav>
+    <div class="row align-items-center g-4">
+      <div class="col-lg-8">
+        <span class="eyebrow">Processus de souscription</span>
+        <h1>Comment ça marche ?</h1>
+        <p class="hero-lead">Souscrivez votre assurance RC Pro en 3 étapes simples. De la sélection de votre formule à la réception de votre attestation, tout est pensé pour vous accompagner.</p>
+      </div>
+      <div class="col-lg-4">
+        <div class="inner-hero-img img-placeholder">
+          <i class="bi bi-image"></i>
+          <span>Parcours client</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3 ÉTAPES ============ -->
+<section class="steps" style="padding:60px 0;background:var(--bg-neutral);">
+  <div class="container">
+    <div class="section-head text-center">
+      <span class="eyebrow">Le parcours</span>
+      <h2>Trois étapes, un accompagnement continu</h2>
+      <p>Chaque étape est conçue pour être simple et rapide, avec un interlocuteur unique à vos côtés.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="step-card">
+          <span class="step-num-badge">1</span>
+          <div class="step-icon"><i class="bi bi-ui-checks"></i></div>
+          <div class="step-label">Étape 1</div>
+          <h3>Choisissez votre assurance</h3>
+          <p>Sélectionnez la formule adaptée à votre activité : Pack L'Essentiel pour les foires et marchés, ou RC Manèges Catégorie 1 / 2 pour les exploitants de manèges. Le comparateur vous aide à visualiser les différences.</p>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="step-card">
+          <span class="step-num-badge">2</span>
+          <div class="step-icon"><i class="bi bi-file-earmark-text"></i></div>
+          <div class="step-label">Étape 2</div>
+          <h3>Complétez votre souscription et transmettez les justificatifs</h3>
+          <p>Renseignez les informations nécessaires à votre contrat et déposez vos justificatifs en toute sécurité. Les pièces demandées vous sont précisées lors de la souscription.</p>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="step-card">
+          <span class="step-num-badge">3</span>
+          <div class="step-icon"><i class="bi bi-patch-check"></i></div>
+          <div class="step-label">Étape 3</div>
+          <h3>Recevez votre attestation</h3>
+          <p>Votre attestation est délivrée sous 24h ouvrées, selon les conditions du contrat et la réception des justificatifs. Vous pouvez ensuite la télécharger depuis votre espace client.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HIGHLIGHT 24H ============ -->
+<section style="padding:0 0 60px;background:var(--bg-neutral);">
+  <div class="container">
+    <div class="highlight-24h">
+      <div class="h-icon"><i class="bi bi-clock-history"></i></div>
+      <div style="flex:1;min-width:260px;">
+        <h3>Engagement : attestation sous 24h ouvrées</h3>
+        <p>Nous nous engageons à vous délivrer votre attestation sous 24 heures ouvrées, sous réserve des conditions réelles de la compagnie d'assurance et de la réception complète de vos justificatifs. Ce délai peut varier selon la complexité du dossier.</p>
+      </div>
+      <a href="contact.html" class="btn btn-orange px-4" style="flex-shrink:0;">Nous contacter</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ESPACE DE DÉPÔT SÉCURISÉ ============ -->
+<section class="about" style="padding:60px 0;">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <span class="eyebrow">Dépôt sécurisé</span>
+        <h2 class="about-title">Un espace sécurisé pour transmettre vos documents</h2>
+        <p class="text-muted">Pour compléter votre souscription, vous devez transmettre plusieurs justificatifs (pièce d'identité, justificatif d'activité, etc.). Ces documents sont déposés dans un espace sécurisé, accessible depuis votre espace client.</p>
+        <p class="text-muted">Le paiement est également 100 % sécurisé. Les modalités exactes de dépôt et les pièces à fournir vous sont communiquées lors de votre souscription.</p>
+        <a href="espace-client.html" class="btn btn-outline-green px-4">Accéder à l'espace client</a>
+      </div>
+      <div class="col-lg-6">
+        <div class="img-placeholder" style="height:280px;border-radius:14px;"><i class="bi bi-image"></i><span>Espace sécurisé</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="cta-band" style="background:linear-gradient(135deg,#b9c4bc 0%,#d7ded9 100%);">
+  <div class="cta-overlay"></div>
+  <div class="container position-relative text-center">
+    <h2>Prêt à commencer votre souscription ?</h2>
+    <p>Choisissez votre formule et lancez votre souscription dès maintenant.</p>
+    <div class="cta-buttons">
+      <a href="nos-assurances.html" class="btn btn-orange px-4">Choisir mon assurance</a>
+      <a href="tel:0970170272" class="btn btn-ghost px-4">09 701 702 72</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="client-faq" style="padding:60px 0;">
+  <div class="container" style="max-width:820px;">
+    <span class="eyebrow text-center d-block">FAQ</span>
+    <h2 class="text-center mb-4">Questions fréquentes sur le processus</h2>
+    <div class="accordion" id="faqProcess">
+      <div class="accordion-item">
+        <h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#pr1">Quels justificatifs dois-je fournir ?</button></h3>
+        <div id="pr1" class="accordion-collapse collapse" data-bs-parent="#faqProcess"><div class="accordion-body">Les justificatifs demandés vous sont précisés lors de la souscription. Ils dépendent de votre activité et de la formule choisie. En cas de doute, contactez nos conseillers.</div></div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#pr2">Le délai de 24h est-il garanti ?</button></h3>
+        <div id="pr2" class="accordion-collapse collapse" data-bs-parent="#faqProcess"><div class="accordion-body">L'attestation est délivrée sous 24h ouvrées, selon les conditions réelles de la compagnie d'assurance et sous réserve de la réception complète de vos justificatifs. Ce délai peut varier selon la complexité du dossier.</div></div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#pr3">Comment se passe le paiement ?</button></h3>
+        <div id="pr3" class="accordion-collapse collapse" data-bs-parent="#faqProcess"><div class="accordion-body">Le paiement est 100 % sécurisé. Les modalités exactes (moyens de paiement acceptés, échéancier) vous sont communiquées lors de la souscription.</div></div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#pr4">Puis-je suivre l'avancement de ma souscription ?</button></h3>
+        <div id="pr4" class="accordion-collapse collapse" data-bs-parent="#faqProcess"><div class="accordion-body">Vous pouvez accéder à votre espace client pour consulter vos documents et suivre l'avancement de votre dossier. Les modalités exactes de suivi sont à confirmer auprès de nos conseillers.</div></div>
+      </div>
+    </div>
+    <div class="text-center mt-4"><a href="faq.html" class="btn btn-outline-green">Voir toutes les questions</a></div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <img src="assets/images/logo_assurances_alexandre.png.webp" alt="Assurance Alexandre" height="40" width="200" class="mb-3">
+        <p>Spécialiste de l'assurance RC Pro pour les commerçants non sédentaires et les forains.</p>
+        <p class="ft-contact"><i class="bi bi-telephone"></i> 09 701 702 72<br><i class="bi bi-envelope"></i> souscription@cfassurances.com</p>
+      </div>
+      <div class="col-lg-2 col-md-4"><h4>Nos assurances</h4><ul><li><a href="pack-essentiel.html">Pack L'Essentiel</a></li><li><a href="rc-maneges-categorie-1.html">RC Manèges Cat. 1</a></li><li><a href="rc-maneges-categorie-2.html">RC Manèges Cat. 2</a></li><li><a href="comparateur-garanties.html">Comparateur</a></li></ul></div>
+      <div class="col-lg-2 col-md-4"><h4>Informations</h4><ul><li><a href="le-cabinet.html">Le Cabinet</a></li><li><a href="comment-ca-marche.html">Comment ça marche ?</a></li><li><a href="guides-conseils.html">Guides & Conseils</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
+      <div class="col-lg-2 col-md-4"><h4>Espace client</h4><ul><li><a href="espace-client.html">Espace client</a></li><li><a href="espace-client.html">Mon compte</a></li><li><a href="declarer-sinistre.html">Déclarer un sinistre</a></li><li><a href="contact.html">Contact</a></li><li><a href="faq.html">Faq</a></li></ul></div>
+      <div class="col-lg-2"><h4>Légal</h4><ul><li>ORIAS 13003987</li><li>SIREN 790 883 839</li><li>CF Assurance – SASU</li></ul></div>
+    </div>
+    <hr>
+    <div class="ft-bottom"><span>© 2026 Assurance Alexandre – CF Assurance. Tous droits réservés. · <span> </span></span><span><a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Politique de confidentialité</a></span></div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
